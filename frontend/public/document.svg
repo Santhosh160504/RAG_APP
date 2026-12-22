@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370" height="206" viewBox="0 0 370 206" fill="none">
+  <defs>
+    <linearGradient id="glass" x1=".18" y1=".1" x2=".74" y2=".9">
+      <stop stop-color="#7559fc" stop-opacity=".6"/><stop offset=".47" stop-color="#7457ff" stop-opacity=".24"/><stop offset="1" stop-color="#7f54ff" stop-opacity=".46"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#b398ff"/><stop offset=".3" stop-color="#7145e7"/><stop offset=".52" stop-color="#c1afff"/><stop offset=".8" stop-color="#9260fa"/><stop offset="1" stop-color="#bcabff"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#e2dcff"/><stop offset=".25" stop-color="#bb9dff"/><stop offset=".59" stop-color="#9462ff"/><stop offset="1" stop-color="#5d33e4"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2=".9" y2=".7">
+      <stop stop-color="white"/><stop offset=".51" stop-color="#e4daff"/><stop offset="1" stop-color="#a687ff"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1=".5" x2="1" y2=".5">
+      <stop stop-color="#7458eb"/><stop offset=".18" stop-color="#4623b9"/><stop offset=".55" stop-color="#4311c5"/><stop offset="1" stop-color="#c1aeff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".8" y1=".1" x2=".2" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#d3c5ff"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#996aff" stop-opacity=".58"/><stop offset=".6" stop-color="#6f3aff" stop-opacity=".23"/><stop offset="1" stop-color="#562aff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="shadow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <path id="tile" d="M112 143 Q102 139 112 134 L175 111 Q185 107 195 111 L258 134 Q268 139 258 143 L195 167 Q185 171 175 167Z" fill="url(#glass)" stroke="url(#rim)" stroke-width="1.2"/>
+    <path id="star" d="M0-14 C1.8-4 3-2 12 0 3 2 1.8 4 0 14 -1.8 4-3 2-12 0-3-2-1.8-4 0-14" fill="currentColor"/>
+  </defs>
+  <ellipse cx="185" cy="117" rx="153" ry="89" fill="url(#aura)" opacity=".6"/>
+  <g stroke="#8c6dff" stroke-width=".8">
+    <ellipse cx="185" cy="140" rx="131" ry="44" opacity=".26"/>
+    <ellipse cx="185" cy="140" rx="165" ry="58" opacity=".24" stroke-dasharray="2 6"/>
+  </g>
+  <use xlink:href="#tile" y="17" opacity=".42"/>
+  <use xlink:href="#tile" y="9" opacity=".72"/>
+  <use xlink:href="#tile" opacity=".98"/>
+  <ellipse cx="185" cy="134" rx="62" ry="20" fill="url(#aura)"/>
+  <path d="m141 127 78 14" stroke="#3504b2" stroke-width="11" filter="url(#blur)"/>
+  <g transform="rotate(11 185 88)">
+    <rect x="143" y="31" width="88" height="111" fill="#a373ff" opacity=".4" rx="15" filter="url(#blur)"/>
+    <path d="M200 28H151Q137 28 137 42V129Q137 142 151 142H215Q230 142 230 128V57Z" fill="url(#side)" stroke="#a587ff"/>
+    <path d="M201 26H155Q141 26 141 40V126Q141 139 155 139H217Q231 139 231 126V56Z" fill="url(#paper)" stroke="url(#shine)" stroke-width="1.6"/>
+    <path d="M144 87V41Q144 29 155 29H199V45Q199 58 211 58H228V68Z" fill="#fff" opacity=".065"/>
+    <path d="M201 28V49Q201 62 214 62H230V56Z" fill="#4714ce" opacity=".52" filter="url(#shadow)"/>
+    <path d="M200 26V45Q200 57 212 57H231Q231 54 226 49L208 31Q203 26 200 26Z" fill="url(#fold)" stroke="#fff" stroke-width="1"/>
+    <g stroke="#4828c2" stroke-width="5.5" stroke-linecap="round" opacity=".52" filter="url(#shadow)">
+      <path d="M161 76H210M161 91H210M161 106H190"/>
+    </g>
+    <path d="M161 74H210M161 89H210M161 104H190" stroke="#f4eeff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g color="#a786ff">
+    <use xlink:href="#star" transform="translate(104 76) scale(.86)"/>
+    <use xlink:href="#star" transform="translate(270 47) scale(.49)"/>
+    <use xlink:href="#star" transform="translate(293 128) scale(.42)"/>
+  </g>
+  <g color="#e0d4ff">
+    <use xlink:href="#star" transform="translate(251 79) scale(1.27)"/>
+    <use xlink:href="#star" transform="translate(121 53) scale(.38)"/>
+    <use xlink:href="#star" transform="translate(92 128) scale(.42)"/>
+  </g>
+  <g fill="#9777ff">
+    <circle cx="71" cy="99" r="1.7"/><circle cx="235" cy="21" r="1.4"/><circle cx="285" cy="90" r="1.6"/>
+    <circle cx="55" cy="143" r="2.5"/><circle cx="296" cy="163" r="2.4"/><circle cx="124" cy="180" r="1.8"/>
+    <circle cx="322" cy="111" r="1.2"/><circle cx="80" cy="56" r="1.2"/><circle cx="153" cy="20" r="1.2"/>
+  </g>
+</svg>
